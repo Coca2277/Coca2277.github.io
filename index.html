@@ -40,9 +40,9 @@
   } catch (e) {}
 })();
 </script>
-<link rel="stylesheet" href="css/site.css?v=mxuiad4i">
-<script src="js/pays.js?v=mxuiad4i"></script>
-<script src="js/i18n.js?v=mxuiad4i"></script>
+<link rel="stylesheet" href="css/site.css?v=mxxd660x">
+<script src="js/pays.js?v=mxxd660x"></script>
+<script src="js/i18n.js?v=mxxd660x"></script>
 <style>.langsw{font:inherit;font-size:13px;padding:4px 6px;border-radius:8px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;cursor:pointer}.langsw option{color:#111}</style>
 </head>
 <body>
@@ -57,6 +57,7 @@
       <span data-lang-switch></span>
       <a class="lnk" href="#produits">Dosis Bar &amp; Dosis Resto</a>
       <a class="lnk" href="#prix">Tarifs</a>
+      <a class="lnk" href="guide.html">Guide d'utilisation</a>
       <a class="lnk" href="app.html">Se connecter</a>
       <a class="btn small" href="app.html">Essayer gratuitement</a>
     </nav>
@@ -68,12 +69,14 @@
   <section class="hero" aria-labelledby="t-hero">
     <div class="wrap">
       <div>
+        <p class="quoi">L'application de gestion des bars et des restaurants</p>
         <h1 class="h" id="t-hero">Chaque mois, de l'argent quitte votre établissement sans bruit.</h1>
-        <p class="lead">Prix trop bas, main lourde, casse, plats mal calculés, stock qui dort. Dosis Bar retrouve ce que vous perdez, au bar comme en cuisine, et vous dit quoi corriger. Faites le test avec une de vos bouteilles.</p>
+        <p class="lead">Marge de chaque verre et de chaque plat, stock, inventaire, commandes fournisseurs, hygiène et bilan pour le comptable : tout est dans une seule app, sur votre téléphone. Dosis Bar retrouve l'argent que vous perdez et vous dit quoi corriger.</p>
         <div class="sous">
           <a class="btn" href="app.html">Essayer gratuitement</a>
-          <span>Sans carte bancaire, sans rendez-vous.</span>
+          <a class="btn ghost" href="app.html?demo">Voir la démo</a>
         </div>
+        <p class="mini">La démo s'ouvre sans inscription. L'essai dure 14 jours, sans carte bancaire. <a href="guide.html">Lire le guide d'utilisation</a></p>
       </div>
 
       <form class="verre" id="verre" aria-label="Calculer la marge d'un verre ou d'une bouteille" onsubmit="return false">
@@ -101,6 +104,24 @@
       <p class="big h" id="t-fuite">Un centilitre de trop dans chaque verre, c'est <output id="perte">1 457 €</output> de ventes perdues par an, sur cette seule bouteille.</p>
       <ul class="fuites" role="list"><li>Prix pas mis à jour</li><li>Main lourde</li><li>Casse et verres offerts</li><li>Plats mal calculés</li><li>Stock qui dort</li><li>Charges oubliées dans le prix</li></ul>
       <p class="note">Calculé avec votre verre ci-dessus, pour 10 verres de ce produit par soir, 6 soirs sur 7. Multipliez par toute votre carte, ajoutez la cuisine : Dosis Bar chiffre chacune de ces fuites et vous rend cet argent.</p>
+    </div>
+  </section>
+
+  
+  <section class="comment" id="comment" aria-labelledby="t-comment">
+    <div class="wrap">
+      <h2 class="titre h" id="t-comment">Comment ça marche ?</h2>
+      <ol class="etapes" role="list">
+        <li><span class="n h">1</span><h3 class="h">Mettez votre carte</h3><p>Scannez vos bouteilles, prenez-les dans le catalogue ou importez le fichier de votre caisse. Dosis Bar calcule tout de suite la marge de chaque verre, cocktail et bouteille.</p></li>
+        <li><span class="n h">2</span><h3 class="h">Servez</h3><p>Vos barmen notent les ventes en mode Service, ou vous envoyez le fichier de votre caisse. Le stock descend tout seul, verre après verre.</p></li>
+        <li><span class="n h">3</span><h3 class="h">Suivez et corrigez</h3><p>Chaque matin, vous voyez ce que vous avez gagné, ce qui manque et les prix à revoir. La commande fournisseur se prépare en un toucher, le bilan du mois part au comptable.</p></li>
+      </ol>
+      <p class="resto-note">Vous servez à manger ? Avec l'option Dosis Resto, la même app calcule le coût de chaque plat, les allergènes et tient votre hygiène. <a href="#produits">Voir Dosis Bar &amp; Dosis Resto</a></p>
+      <div class="sous">
+        <a class="btn" href="app.html?demo">Voir la démo</a>
+        <a class="btn ghost" href="guide.html">Lire le guide d'utilisation</a>
+      </div>
+      <p class="mini">La démo s'ouvre avec des produits d'exemple, sans inscription. Touchez à tout : elle reste dans votre navigateur.</p>
     </div>
   </section>
 
@@ -331,6 +352,6 @@ var TVA = 1 + (window.DOSIS_PAYS ? window.DOSIS_PAYS.rate("alc") : 0.2);
   document.querySelectorAll("[data-px]").forEach(function (e) { var k = e.getAttribute("data-px"), an = /_an$/.test(k), v = Z[1][k.replace("_an", "")];
     if (v != null) e.textContent = f.format(an ? v * 10 : v); }); })();
 </script>
-<script src="js/visite.js?v=mxuiad4i" defer></script>
+<script src="js/visite.js?v=mxxd660x" defer></script>
 </body>
 </html>
