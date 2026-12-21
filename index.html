@@ -40,9 +40,9 @@
   } catch (e) {}
 })();
 </script>
-<link rel="stylesheet" href="css/site.css?v=mxxf003y">
-<script src="js/pays.js?v=mxxf003y"></script>
-<script src="js/i18n.js?v=mxxf003y"></script>
+<link rel="stylesheet" href="css/site.css?v=mxxm0puz">
+<script src="js/pays.js?v=mxxm0puz"></script>
+<script src="js/i18n.js?v=mxxm0puz"></script>
 <style>.langsw{font:inherit;font-size:13px;padding:4px 6px;border-radius:8px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;cursor:pointer}.langsw option{color:#111}</style>
 </head>
 <body>
@@ -58,6 +58,7 @@
       <a class="lnk" href="#produits">Dosis Bar &amp; Dosis Resto</a>
       <a class="lnk" href="#prix">Tarifs</a>
       <a class="lnk" href="guide.html">Guide d'utilisation</a>
+      <a class="lnk" href="#contact">Contact</a>
       <a class="lnk" href="app.html">Se connecter</a>
       <a class="btn small" href="app.html">Essayer gratuitement</a>
     </nav>
@@ -295,6 +296,19 @@
     </div>
   </section>
 
+  
+  <section class="contact" id="contact" aria-labelledby="t-contact">
+    <div class="wrap">
+      <h2 class="titre h" id="t-contact">Nous contacter</h2>
+      <p class="intro">Une question avant de commencer, un souci dans l'app, une idée ? Écrivez-nous, c'est le fondateur qui vous répond.</p>
+      <div class="ctc">
+        <a class="ctc-c" href="https://wa.me/33661819981?text=Bonjour%2C%20j%27ai%20une%20question%20sur%20Dosis%20Bar." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5l1.3-3.9A8 8 0 1 1 8.4 18.7z"/><path d="M9 10h.01M12 10h.01M15 10h.01" stroke-linecap="round" stroke-width="2.6"/></svg><b>Chat en direct</b><span>Sur WhatsApp, réponse rapide aux heures d'ouverture.</span></a>
+        <a class="ctc-c" href="mailto:contact@dosisbar.com"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><b>Par e-mail</b><span>contact@dosisbar.com</span></a>
+        <a class="ctc-c" href="guide.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg><b>Guide d'utilisation</b><span>Toutes les fonctions, pas à pas.</span></a>
+      </div>
+    </div>
+  </section>
+
   <section class="fin" aria-labelledby="t-fin">
     <div class="wrap">
       <h2 class="titre h" id="t-fin">Votre prochain service, en sachant ce que vous gagnez.</h2>
@@ -302,6 +316,7 @@
     </div>
   </section>
 </main>
+<a class="chat-live" href="https://wa.me/33661819981?text=Bonjour%2C%20j%27ai%20une%20question%20sur%20Dosis%20Bar." target="_blank" rel="noopener" aria-label="Chat en direct sur WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5l1.3-3.9A8 8 0 1 1 8.4 18.7z"/><path d="M9 10h.01M12 10h.01M15 10h.01" stroke-linecap="round" stroke-width="2.6"/></svg><span>Chat en direct</span></a>
 
 <footer>
   <div class="wrap">
@@ -367,7 +382,7 @@ var TVA = 1 + (window.DOSIS_PAYS ? window.DOSIS_PAYS.rate("alc") : 0.2);
   document.querySelectorAll("[data-px]").forEach(function (e) { var k = e.getAttribute("data-px"), an = /_an$/.test(k), v = Z[1][k.replace("_an", "")];
     if (v != null) e.textContent = f.format(an ? v * 10 : v); }); })();
 </script>
-<script src="js/visite.js?v=mxxf003y" defer></script>
+<script src="js/visite.js?v=mxxm0puz" defer></script>
 <script>(function(){var v=document.querySelector(".tel video"),b=document.getElementById("demoSon");if(!v)return;
 if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();v.controls=true;}
 if(b)b.onclick=function(){v.muted=!v.muted;if(!v.muted)v.play();b.setAttribute("aria-pressed",String(!v.muted));var t=v.muted?"🔊 Activer le son":"🔇 Couper le son";b.textContent=window.DOSIS_T?window.DOSIS_T(t):t;};})();</script>
