@@ -10,7 +10,7 @@
 <meta name="description" content="Comment utiliser Dosis Bar : créer sa carte, suivre le service, faire l'inventaire, inviter son équipe. Le guide pas à pas pour les patrons de bar et de restaurant.">
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
-<link rel="stylesheet" href="css/doc.css?v=my4n7ra7">
+<link rel="stylesheet" href="css/doc.css?v=my4oft8n">
 <style>
   .intro{font-size:18px;color:var(--txt);max-width:60ch}
   .som{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px 10px;margin:22px 0 8px}
@@ -32,15 +32,15 @@
   b.k{font-weight:600;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:7px;padding:0 6px;white-space:nowrap}
   @media (max-width:620px){.som ol{columns:1}.ecran{flex-direction:column}.ecran img{width:min(240px,70%);align-self:center}}
 </style>
-<script src="js/pays.js?v=my4n7ra7"></script>
-<script src="js/i18n.js?v=my4n7ra7"></script>
+<script src="js/pays.js?v=my4oft8n"></script>
+<script src="js/i18n.js?v=my4oft8n"></script>
 <style>.langsw{font:inherit;font-size:13px;padding:4px 6px;border-radius:8px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;cursor:pointer}.langsw option{color:#111}</style>
 </head>
 <body>
 <div class="top"><a class="logo" href="./"><img class="lmark" src="icons/logo-bar.svg" width="20" height="23" alt="">Dosis <span>Bar</span></a><a class="back" href="app.html">Ouvrir l'app</a></div>
 
 <h1>Guide d'utilisation</h1>
-<p class="maj">Pour les patrons de bar et de restaurant · mis à jour le 20 novembre 2026</p>
+<p class="maj">Pour les patrons de bar et de restaurant · mis à jour le 26 décembre 2026</p>
 <p class="intro">Dosis Bar vous dit ce que gagne chaque verre, ce que rapporte chaque soirée et où part votre stock. Ce guide vous accompagne pas à pas, des premières minutes jusqu'au bilan du mois.</p>
 
 <nav class="som" aria-label="Sommaire">
@@ -52,6 +52,7 @@
     <li><a href="#stock">Stock, factures, inventaire et commandes</a></li>
     <li><a href="#calculs">Les calculs rapides</a></li>
     <li><a href="#resto">Dosis Resto : vos plats</a></li>
+    <li><a href="#salle">Dosis Salle : la prise de commande</a></li>
     <li><a href="#equipe">Votre équipe</a></li>
     <li><a href="#reglages">Les réglages utiles</a></li>
     <li><a href="#abonnement">Votre abonnement</a></li>
@@ -169,16 +170,31 @@
 </ol>
 <p>Les allergènes des ingrédients remontent dans les plats : la <b>carte des allergènes</b> se prépare toute seule (Réglages).</p>
 
-<h2 id="equipe"><span class="n">8</span>Votre équipe</h2>
+<h2 id="salle"><span class="n">8</span>Dosis Salle : la prise de commande</h2>
+<p class="ou">Option · Service › Prise de commande en salle</p>
+<p>Vos serveurs prennent la commande à la table sur leur téléphone. Les boissons partent sur l'<b>écran du bar</b>, les plats sur l'<b>écran de la cuisine</b>, et le serveur est prévenu quand c'est prêt. Dosis n'encaisse pas : l'addition se fait toujours sur votre caisse.</p>
+<ol class="pas">
+  <li><b>Activer</b> : Réglages › <b class="k">Prise de commande en salle</b>, cochez <b>Activer</b> et indiquez le nombre de tables. Pour envoyer des plats en cuisine, Dosis Resto doit aussi être activé, avec vos plats et leur prix de vente.</li>
+  <li><b>Inviter l'équipe</b> : Réglages › Équipe › <b class="k">Inviter un barman</b> pour chaque serveur (un code par personne), et <b class="k">Inviter la cuisine</b> pour la tablette du chef. Ils ne voient ni vos prix d'achat, ni vos marges.</li>
+  <li><b>Prendre la commande</b> : Service › <b class="k">Prise de commande en salle</b>, touchez une table, ajoutez les boissons et les plats, avec une précision si besoin (cuisson, allergie). Rien ne part tant que vous n'avez pas touché <b class="k">Envoyer</b> : vous pouvez prendre la commande de tout le monde, fermer et revenir.</li>
+  <li><b>Préparer</b> : sur l'<b>Écran bar</b> ou l'<b>Écran cuisine</b>, les commandes arrivent avec un son. Touchez une ligne quand vous la commencez, puis encore quand elle est prête, ou <b class="k">Tout est prêt</b>. Une commande qui attend passe en orange après 8 minutes, en rouge après 15.</li>
+  <li><b>Servir</b> : le serveur reçoit « Table 4 : plats prêts » et la table devient verte. Il marque ce qui est servi.</li>
+  <li><b>L'addition</b> : le serveur touche <b class="k">Demander l'addition</b>. Sur l'<b>Écran caisse</b>, posé à côté de votre caisse, la table s'affiche avec le détail et le total. Tapez la note sur votre caisse, encaissez, puis touchez <b class="k">Encaissé sur la caisse</b> : la table se libère.</li>
+</ol>
+<p>Les boissons et les plats envoyés comptent dans le <b>service du jour</b> : prix TTC, HT selon la TVA de chaque article, marge et stock des boissons. Si votre caisse est connectée par sa clé API, ses ventes arrivent déjà dans Dosis : la salle ne les compte pas une deuxième fois.</p>
+<p>Prix : <b>+ 24 € HT par mois</b> avec Dosis Bar, inclus dans Dosis Bar Pro, ouvert pendant l'essai gratuit.</p>
+
+<h2 id="equipe"><span class="n">9</span>Votre équipe</h2>
 <p class="ou">Réglages › Équipe</p>
 <ul>
   <li><b>Inviter un barman</b> : Dosis Bar vous donne un code. Le barman crée son compte, touche <b class="k">Changer d'établissement ou rejoindre</b> et entre le code.</li>
-  <li>Le barman ne voit que le <b>Service</b> : il compte les ventes, sans voir vos prix d'achat ni vos marges.</li>
+  <li>Le barman ne voit que le <b>Service</b> (et la prise de commande en salle si elle est activée) : il compte les ventes, sans voir vos prix d'achat ni vos marges.</li>
+  <li><b>Inviter la cuisine</b> : pour le chef ou la tablette de la cuisine. Elle voit l'écran des commandes de la cuisine et l'onglet Hygiène, sans vos prix d'achat ni vos marges.</li>
   <li><b>Inviter un associé</b> : il a les mêmes droits que vous.</li>
   <li>Pour retirer quelqu'un, touchez <b class="k">Retirer</b> à côté de son nom, puis confirmez.</li>
 </ul>
 
-<h2 id="reglages"><span class="n">9</span>Les réglages utiles</h2>
+<h2 id="reglages"><span class="n">10</span>Les réglages utiles</h2>
 <p class="ou">Icône Réglages, en haut à droite</p>
 <ul>
   <li><b>Objectifs de marge</b> : par défaut 80 % pour les spiritueux et cocktails, 65 % pour les bouteilles et canettes servies entières.</li>
@@ -190,17 +206,17 @@
   <li><b>Compte</b> : changer d'email ou de mot de passe, télécharger toutes vos données, quitter ou supprimer l'établissement.</li>
 </ul>
 
-<h2 id="abonnement"><span class="n">10</span>Votre abonnement</h2>
+<h2 id="abonnement"><span class="n">11</span>Votre abonnement</h2>
 <p class="ou">Réglages › Mon abonnement</p>
 <ul>
   <li>Pendant les 14 jours d'essai, tout est ouvert. Trois jours avant la fin, vous recevez un email de rappel.</li>
-  <li>Choisissez votre formule : <b>Dosis Bar 35 € HT par mois</b>, l'option <b>Dosis Resto + 35 € HT</b> (hygiène comprise), ou <b>Dosis Bar Pro 99 € HT</b>, qui ajoute Dosis Resto, l'hygiène, la lecture automatique des factures et la caisse connectée. En payant à l'année, 2 mois sont offerts. Au Royaume-Uni, en Suisse et aux États-Unis, les prix sont dans la monnaie du pays.</li>
+  <li>Choisissez votre formule : <b>Dosis Bar 35 € HT par mois</b>, avec les options <b>Dosis Resto + 35 € HT</b> (hygiène comprise) et <b>Dosis Salle + 24 € HT</b> (prise de commande), ou <b>Dosis Bar Pro 99 € HT</b>, qui comprend Dosis Resto, l'hygiène, Dosis Salle, la lecture automatique des factures et la caisse connectée. En payant à l'année, 2 mois sont offerts. Au Royaume-Uni, en Suisse et aux États-Unis, les prix sont dans la monnaie du pays.</li>
   <li>Le paiement se fait sur la page sécurisée de Mollie. Une facture vous est envoyée par email à chaque paiement, et vous la retrouvez dans <b class="k">Mes factures</b>.</li>
   <li>Sans abonnement à la fin de l'essai, rien n'est perdu : vos données restent consultables, mais ne peuvent plus être modifiées.</li>
   <li>Vous pouvez changer de formule ou résilier à tout moment, au même endroit.</li>
 </ul>
 
-<h2 id="questions"><span class="n">11</span>Questions fréquentes</h2>
+<h2 id="questions"><span class="n">12</span>Questions fréquentes</h2>
 <h3>Comment mettre Dosis Bar sur l'écran d'accueil ?</h3>
 <p><b>iPhone :</b> ouvrez dosisbar.com/app.html dans Safari, touchez le bouton Partager (le carré avec une flèche), puis <b>Sur l'écran d'accueil</b>.<br>
 <b>Android :</b> ouvrez-le dans Chrome, touchez les trois points en haut à droite, puis <b>Installer l'application</b> ou <b>Ajouter à l'écran d'accueil</b>.</p>
@@ -220,6 +236,6 @@
 </div>
 
 <footer><a href="./">Accueil</a><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d'utilisation</a><a href="cgv.html">CGV</a><span>© 2026 PARIS RHUM CLUB</span><span data-lang-switch></span></footer>
-<script src="js/visite.js?v=my4n7ra7" defer></script>
+<script src="js/visite.js?v=my4oft8n" defer></script>
 </body>
 </html>
