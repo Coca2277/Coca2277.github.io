@@ -40,9 +40,9 @@
   } catch (e) {}
 })();
 </script>
-<link rel="stylesheet" href="css/site.css?v=my4ke8vr">
-<script src="js/pays.js?v=my4ke8vr"></script>
-<script src="js/i18n.js?v=my4ke8vr"></script>
+<link rel="stylesheet" href="css/site.css?v=my4l97vv">
+<script src="js/pays.js?v=my4l97vv"></script>
+<script src="js/i18n.js?v=my4l97vv"></script>
 <style>.langsw{font:inherit;font-size:13px;padding:4px 6px;border-radius:8px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;cursor:pointer}.langsw option{color:#111}</style>
 </head>
 <body>
@@ -257,6 +257,7 @@
             <li>Bénéfice réel avec vos charges fixes</li>
           </ul>
           <p class="cond">Option <img src="icons/logo-resto.svg" width="13" height="15" alt="" style="display:inline;vertical-align:-2px"> Dosis Resto : <b>+ <span data-px="resto">35 €</span> HT par mois</b>. Fiches plats, préparations, coût de l'assiette et hygiène (relevés, réception, nettoyage), pour restaurants, fast-foods et traiteurs.</p>
+          <p class="cond">Option 🍽️ Dosis Salle : <b>+ <span data-px="salle">24 €</span> HT par mois</b>. Prise de commande à table, écran bar et écran cuisine, serveurs et écrans illimités. Dosis n'encaisse pas : l'addition se fait sur votre caisse.</p>
           <a class="btn ghost" href="app.html">Créer mon compte</a>
         </div>
         <div class="formule">
@@ -266,6 +267,7 @@
             <li><b>Factures fournisseurs lues automatiquement</b> : une photo, et vos prix d'achat et votre stock sont à jour</li>
             <li><b>Caisse connectée</b> : les ventes arrivent toutes seules, sans fichier</li>
             <li><b>Dosis Resto inclus</b> : coût, marge et allergènes de vos plats</li>
+            <li><b>Dosis Salle inclus</b> : prise de commande à table, écrans bar et cuisine, écran caisse</li>
             <li><b>Hygiène incluse</b>, même pour un bar sans cuisine : relevés de température, réception, nettoyage, dossier pour le contrôle sanitaire</li>
             <li>Marge de chaque verre, cocktail et bouteille, prix conseillés</li><li>Service en direct, même sans réseau</li>
             <li>Inventaire en scannant les bouteilles</li><li>Commandes fournisseurs par email ou WhatsApp</li>
@@ -377,12 +379,12 @@ var TVA = 1 + (window.DOSIS_PAYS ? window.DOSIS_PAYS.rate("alc") : 0.2);
 <script>
 /* Prix dans la monnaie du pays du visiteur (Royaume-Uni, Suisse, États-Unis) ; zone euro : prix affichés en euros. */
 (function () { var P = window.DOSIS_PAYS; if (!P) return;
-  var Z = {GB: ["GBP", {pilote: 19, bar: 32, pro: 89, resto: 30}], CH: ["CHF", {pilote: 25, bar: 45, pro: 119, resto: 40}], US: ["USD", {pilote: 25, bar: 49, pro: 129, resto: 45}]}[P.pays()];
+  var Z = {GB: ["GBP", {pilote: 19, bar: 32, pro: 89, resto: 30, salle: 21}], CH: ["CHF", {pilote: 25, bar: 45, pro: 119, resto: 40, salle: 27}], US: ["USD", {pilote: 25, bar: 49, pro: 129, resto: 45, salle: 29}]}[P.pays()];
   if (!Z) return; var f = new Intl.NumberFormat(P.loc(), {style: "currency", currency: Z[0], maximumFractionDigits: 0});
   document.querySelectorAll("[data-px]").forEach(function (e) { var k = e.getAttribute("data-px"), an = /_an$/.test(k), v = Z[1][k.replace("_an", "")];
     if (v != null) e.textContent = f.format(an ? v * 10 : v); }); })();
 </script>
-<script src="js/visite.js?v=my4ke8vr" defer></script>
+<script src="js/visite.js?v=my4l97vv" defer></script>
 <script>(function(){var v=document.querySelector(".tel video"),b=document.getElementById("demoSon");if(!v)return;
 if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();v.controls=true;}
 if(b)b.onclick=function(){v.muted=!v.muted;if(!v.muted)v.play();b.setAttribute("aria-pressed",String(!v.muted));var t=v.muted?"🔊 Activer le son":"🔇 Couper le son";b.textContent=window.DOSIS_T?window.DOSIS_T(t):t;};})();</script>
