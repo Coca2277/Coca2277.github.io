@@ -10,7 +10,7 @@
 <meta name="description" content="Comment utiliser Dosis Bar : créer sa carte, suivre le service, faire l'inventaire, inviter son équipe. Le guide pas à pas pour les patrons de bar et de restaurant.">
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
-<link rel="stylesheet" href="css/doc.css?v=my79noxz">
+<link rel="stylesheet" href="css/doc.css?v=my9xzbpl">
 <style>
   .intro{font-size:18px;color:var(--txt);max-width:60ch}
   .som{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px 10px;margin:22px 0 8px}
@@ -32,8 +32,8 @@
   b.k{font-weight:600;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:7px;padding:0 6px;white-space:nowrap}
   @media (max-width:620px){.som ol{columns:1}.ecran{flex-direction:column}.ecran img{width:min(240px,70%);align-self:center}}
 </style>
-<script src="js/pays.js?v=my79noxz"></script>
-<script src="js/i18n.js?v=my79noxz"></script>
+<script src="js/pays.js?v=my9xzbpl"></script>
+<script src="js/i18n.js?v=my9xzbpl"></script>
 <style>.langsw{font:inherit;font-size:13px;padding:4px 6px;border-radius:8px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;cursor:pointer}.langsw option{color:#111}</style>
 </head>
 <body>
@@ -170,6 +170,8 @@
   <li><b>Plats</b> : composez chaque plat avec ingrédients et préparations. Vous obtenez le coût de l'assiette, la marge et un prix conseillé.</li>
 </ol>
 <p>Les allergènes des ingrédients remontent dans les plats : la <b>carte des allergènes</b> se prépare toute seule (Réglages).</p>
+<h3>Le stock des ingrédients</h3>
+<p>Dans la fiche d'un ingrédient, indiquez votre <b>stock actuel</b> (en kilos, litres ou pièces) et le seuil d'<b>alerte</b>. Ensuite, chaque plat vendu fait baisser ses ingrédients tout seul, d'après la recette : préparations et perte à la préparation comprises. Une annulation les remet. Quand un ingrédient passe sous son seuil, il s'affiche en rouge avec <b>À commander</b> dans l'onglet Ingrédients. Un ingrédient sans stock indiqué n'est pas suivi.</p>
 
 <h2 id="salle"><span class="n">8</span>Dosis Salle : la prise de commande</h2>
 <p class="ou">Option · Service › Prise de commande en salle</p>
@@ -180,6 +182,7 @@
   <li><b>Prendre la commande</b> : Service › <b class="k">Prise de commande en salle</b>, touchez une table, ajoutez les boissons et les plats, avec une précision si besoin (cuisson, allergie). Rien ne part tant que vous n'avez pas touché <b class="k">Envoyer</b> : vous pouvez prendre la commande de tout le monde, fermer et revenir.</li>
   <li><b>Préparer</b> : sur l'<b>Écran bar</b> ou l'<b>Écran cuisine</b>, les commandes arrivent avec un son. Touchez une ligne quand vous la commencez, puis encore quand elle est prête, ou <b class="k">Tout est prêt</b>. Une commande qui attend passe en orange après 8 minutes, en rouge après 15.</li>
   <li><b>Servir</b> : le serveur reçoit « Table 4 : plats prêts » et la table devient verte. Il marque ce qui est servi.</li>
+  <li><b>Entrée, plat, dessert</b> : chaque plat est rangé tout seul (Entrée, Plat ou Dessert, d'après sa catégorie). Touchez l'étiquette pour la changer. L'entrée part tout de suite ; le plat et le dessert restent en attente, visibles par le chef dans « Ensuite ». Quand la table a fini, le serveur touche <b class="k">▶ Envoyer la suite</b> : la cuisine reçoit le plat avec un son. Pour tout envoyer d'un coup, décochez <b>Envoyer les plats en plusieurs fois</b> dans les réglages de la prise de commande.</li>
   <li><b>L'addition</b> : le serveur touche <b class="k">Demander l'addition</b>. Sur l'<b>Écran caisse</b>, posé à côté de votre caisse, la table s'affiche avec le détail et le total. Tapez la note sur votre caisse, encaissez, puis touchez <b class="k">Encaissé sur la caisse</b> : la table se libère.</li>
 </ol>
 <p>Les boissons et les plats envoyés comptent dans le <b>service du jour</b> : prix TTC, HT selon la TVA de chaque article, marge et stock des boissons. Si votre caisse est connectée par sa clé API, ses ventes arrivent déjà dans Dosis : la salle ne les compte pas une deuxième fois.</p>
@@ -246,6 +249,6 @@
 </div>
 
 <footer><a href="./">Accueil</a><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d'utilisation</a><a href="cgv.html">CGV</a><span>© 2026 PARIS RHUM CLUB</span><span data-lang-switch></span></footer>
-<script src="js/visite.js?v=my79noxz" defer></script>
+<script src="js/visite.js?v=my9xzbpl" defer></script>
 </body>
 </html>
